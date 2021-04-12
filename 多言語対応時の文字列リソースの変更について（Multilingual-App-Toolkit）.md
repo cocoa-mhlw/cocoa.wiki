@@ -29,6 +29,8 @@ MATがなくてもリソースの変更はできますが、すべての`.xlf`�
  * `Covid19Radar.ja.xlf`（日本語）
  * `Covid19Radar.zh-Hans.xlf`（中国語）
 
+**翻訳後、`target` 要素の属性 `state` を `new` から `translated` に変更して保存します。**
+
 ```
         <trans-unit id="HomePageHeader2Description" translate="yes" xml:space="preserve">
           <source>Help protect your family and friends by anonymously registering test results.</source>
@@ -36,8 +38,6 @@ MATがなくてもリソースの変更はできますが、すべての`.xlf`�
           <note from="MultilingualBuild" annotates="source" priority="2">周りの人達を守るために匿名での陽性登録へのご協力をお願いいたします。</note>
         </trans-unit>
 ```
-
-**翻訳後、`target` 要素の属性 `state` を `new` から `translated` に変更して保存します。**
 
  4. 変更後、プロジェクトをビルドすると、MATは`Covid19Radar/Resources`以下の`.resx`ファイルを更新します。対応する`AppResources`ファイルに翻訳済の文字列が追加されていることを確認してください。
 
