@@ -1,1 +1,1 @@
-Welcome to the COCOCA wiki!
+Welcome to the COCOA wiki!
