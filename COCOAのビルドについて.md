@@ -18,13 +18,13 @@ Debugに加えて、サーバーとの通信と接触確認APIについてはモ
 ### Release
 リリース用のConfiguration。
 
-## アプリの情報の設定
+## アプリケーションの情報の設定
 
 ### Android
+Androidのアプリケーション情報は、[AndroidManifest.xml](https://github.com/cocoa-mhlw/cocoa/blob/master/Covid19Radar/Covid19Radar.Android/Properties/AndroidManifest.xml)で設定する。
 
-#### Application ID
-
-#### Version
+ * ApplicationId: `manifest`タグの属性`package`
+ * Version: `manifest`タグの属性`android:versionName`
 
 ### iOS
 
