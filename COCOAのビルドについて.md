@@ -1,22 +1,22 @@
 _文体は後で調整する。何を書くかざっくり記述していく。_
 
-## Build Configuration
-COCOAのBuild Configurationは次の通り。
+## ビルド構成（Build Configuration）
+COCOAのビルド構成は次の通り。
 
  * Debug
  * Debug_Mock
  * Release
 
 ### Debug
-デバッグ用のConfiguration。サーバー通信と接触確認APIを利用する。
+デバッグ用の構成。サーバー通信と接触確認APIを利用する。
 [デバッグレベルのログを出力したり、AndroidのAndroidManifestの一部がデバッグ用に切り替わる。](https://github.com/cocoa-mhlw/cocoa/search?q=%22if+DEBUG%22)
 
 ### Debug_Mock
-Debugに加えて、サーバーとの通信と接触確認APIについてはモック（Mock）が応答するConfiguration。
+Debugに加えて、サーバーとの通信と接触確認APIについてはモック（Mock）が応答する構成。
 各種サーバーのURLを指定することなく、また後述する接触確認APIをデバッグ目的で利用する権限がなくても動作する。
 
 ### Release
-リリース用のConfiguration。
+リリース用の構成。
 
 ## アプリケーションの情報の設定
 
@@ -27,10 +27,10 @@ Androidのアプリケーション情報は、[AndroidManifest.xml](https://gith
  * Version: `manifest`タグの属性`android:versionName`
 
 ### iOS
+iOSのアプリケーション情報は、[info.plist](https://github.com/cocoa-mhlw/cocoa/blob/master/Covid19Radar/Covid19Radar.iOS/Info.plist)で設定する。
 
-#### Bundle ID
-
-#### Version
+ * Bundle ID: `CFBundleIdentifier`
+ * Version: `CFBundleShortVersionString`
 
 ## 接触確認APIを利用したデバッグについて
 DebugやReleaseのConfigurationでビルドしても、接触確認APIにはアクセスできない。
